@@ -2,11 +2,12 @@
 
 M.Sc. student in Data Mining at **Shahid Beheshti University (SBU)** · B.Sc. in Computer Science, **Ferdowsi University of Mashhad (FUM)**.
 
-I work on **LLM systems**, focusing on **Agentic AI**, **Parameter-Efficient Fine-Tuning**, and **Model Quantization & Efficient Inference**.
+I work on **LLM systems** and **Reinforcement Learning**, with a current research focus on **the Credit Assignment Problem**, **Agentic AI**, **Parameter-Efficient Fine-Tuning**, and **Model Quantization**.
 
 ---
 
-#### Current Focus
+#### Research & Engineering Focus
+- **Reinforcement Learning:** Exploring **credit assignment** in sequential decision-making and multi-step reasoning (current M.Sc. thesis direction)
 - **Agentic Systems:** Tool-using workflows, structured reasoning, RAG, and trajectory evaluation
 - **Fine-Tuning:** LoRA / PEFT, post-training alignment, and domain adaptation in PyTorch
 - **Quantization & Efficiency:** Low-bit compression and accuracy–latency trade-offs
